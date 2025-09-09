@@ -1,0 +1,13 @@
+C:\Users\3291910-7\source\repos\AirG\AirG\bin\Debug\AirG.exe.config
+C:\Users\3291910-7\source\repos\AirG\AirG\bin\Debug\AirG.exe
+C:\Users\3291910-7\source\repos\AirG\AirG\bin\Debug\AirG.pdb
+C:\Users\3291910-7\source\repos\AirG\AirG\bin\Debug\MaterialSkin.dll
+C:\Users\3291910-7\source\repos\AirG\AirG\obj\Debug\AirG.csproj.AssemblyReference.cache
+C:\Users\3291910-7\source\repos\AirG\AirG\obj\Debug\AirG.Form1.resources
+C:\Users\3291910-7\source\repos\AirG\AirG\obj\Debug\AirG.Properties.Resources.resources
+C:\Users\3291910-7\source\repos\AirG\AirG\obj\Debug\AirG.csproj.GenerateResource.cache
+C:\Users\3291910-7\source\repos\AirG\AirG\obj\Debug\AirG.csproj.CoreCompileInputs.cache
+C:\Users\3291910-7\source\repos\AirG\AirG\obj\Debug\AirG.csproj.Up2Date
+C:\Users\3291910-7\source\repos\AirG\AirG\obj\Debug\AirG.exe
+C:\Users\3291910-7\source\repos\AirG\AirG\obj\Debug\AirG.pdb
+C:\Users\3291910-7\source\repos\AirG\AirG\bin\Debug\Guna.UI2.dll
